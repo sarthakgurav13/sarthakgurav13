@@ -45,7 +45,7 @@ Git · GitHub · IntelliJ IDEA · VS Code · Postman · Linux
 
 ### Backend Development
 - **EduTrack – Classroom & Student Management Portal:** Backend application using Java, Spring Boot, MongoDB and REST APIs.
-- **Marvellous Study Tracker:** Java-based study activity tracker with CSV export.
+- **Study Tracker:** Java-based study activity tracker with CSV export.
 
 ### System Programming & Networking
 - **Customised Virtual File System (CVFS):** Linux-like file system simulation using C.
